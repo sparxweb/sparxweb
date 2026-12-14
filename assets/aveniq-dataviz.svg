@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop stop-color="#202327"/>
+<stop offset="1" stop-color="#111316"/>
+</linearGradient>
+</defs>
+<rect width="900" height="300" rx="18" fill="url(#g)"/>
+<path d="M0 244 H900" stroke="#55595e" stroke-opacity=".5"/>
+<path d="M0 0 H900 V300 H0Z" fill="none" stroke="#777" stroke-opacity=".25"/>
+<path d="M55 54 V230" stroke="#E10600" stroke-width="5"/>
+<text x="82" y="72" fill="#D6A84B" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">05 / FEATURED BUILD</text>
+<text x="82" y="139" fill="#F4F1EA" font-family="Arial,sans-serif" font-weight="700" font-size="48">AVENIQ DATAVIZ</text>
+<text x="84" y="184" fill="#D8D8D5" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">DATA ANALYTICS  /  VISUALISATION</text>
+<text x="84" y="220" fill="#A9ADB1" font-family="Arial,sans-serif" font-size="16">SPREADSHEETS  &#8226;  CHARTS  &#8226;  INSIGHTS</text>
+<text x="82" y="274" fill="#8B8F94" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">aveniqdataviz.insforge.site</text>
+<circle cx="800" cy="95" r="44" fill="none" stroke="#E10600" stroke-opacity=".65" stroke-width="2" stroke-dasharray="5 9">
+<animateTransform attributeName="transform" type="rotate" from="0 800 95" to="360 800 95" dur="16s" repeatCount="indefinite"/>
+</circle>
+<circle cx="800" cy="95" r="27" fill="none" stroke="#D6A84B" stroke-opacity=".8"/>
+<path d="M775 122 H825" stroke="#55595e"/>
+<rect x="780" y="106" width="10" height="16" fill="#E10600">
+<animate attributeName="height" values="16;38;24;16" dur="3s" repeatCount="indefinite"/>
+<animate attributeName="y" values="106;84;98;106" dur="3s" repeatCount="indefinite"/>
+</rect>
+<rect x="795" y="94" width="10" height="28" fill="#D6A84B">
+<animate attributeName="height" values="28;14;40;28" dur="3.6s" repeatCount="indefinite"/>
+<animate attributeName="y" values="94;108;82;94" dur="3.6s" repeatCount="indefinite"/>
+</rect>
+<rect x="810" y="100" width="10" height="22" fill="#8B8F94">
+<animate attributeName="height" values="22;34;12;22" dur="2.8s" repeatCount="indefinite"/>
+<animate attributeName="y" values="100;88;110;100" dur="2.8s" repeatCount="indefinite"/>
+</rect>
+<circle cx="756" cy="269" r="5" fill="#E10600">
+<animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/>
+</circle>
+<text x="770" y="274" fill="#D6A84B" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">LIVE PRODUCT</text>
+</svg>
