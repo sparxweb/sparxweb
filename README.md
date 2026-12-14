@@ -32,7 +32,7 @@ I'm **Syed Abdul Wadood** — a technology enthusiast passionate about **Data Sc
 | 🎓 | **SERIES** | BTech Computer Science & Data Science · 3rd year |
 | 🎯 | **MISSION** | Ideas → products · Data → decisions |
 | 🟢 | **STATUS** | Open to DS / ML / AI internships & collaborations |
-| 📫 | **RADIO** | [sa.wadood1209@gmail.com](mailto:sa.wadood1209@gmail.com) |
+| 📫 | **CONTACT** | [sa.wadood1209@gmail.com](mailto:sa.wadood1209@gmail.com) |
 
 ## 02 / RACING DOMAINS
 
