@@ -1,101 +1,113 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Syed Abdul Wadood — Code, Create, Innovate" width="100%" />
+<!-- Animated header: hosted SVG animation, no local asset upload required -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,45:24113d,100:6d28d9&height=230&section=header&text=SYED%20ABDUL%20WADOOD&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=CODE%20%2F%20CREATE%20%2F%20INNOVATE&descSize=17&descAlignY=58&animation=fadeIn" alt="Animated purple developer header" />
 
-<br/>
+<a href="https://www.linkedin.com/in/syedabdulwadood12092006/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.instagram.com/codewithayaz12/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://wadoodtech.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Explore-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://github.com/sparxweb"><img src="https://img.shields.io/badge/GitHub-sparxweb-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syedabdulwadood12092006/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/codewithayaz12/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wadoodtech.netlify.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sparxweb)
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=780&lines=Curious+mind.+Builder's+hands.;Exploring+Data+Science+%26+AI%2FML.;Turning+ideas+into+working+projects.;Learning+by+building+and+experimenting." alt="Animated developer introduction" />
 
 </div>
 
 ---
 
-## `whoami`
+<table>
+<tr>
+<td width="58%" valign="top">
 
-Hey! I'm **Syed Abdul Wadood** — a developer who enjoys exploring how technology works, experimenting with ideas, and turning them into useful projects.
+## `> whoami`
 
-I’m especially interested in **Data Science, AI/ML, and software development**. I like learning by building, breaking things, fixing them, and making the next version better.
+Hey! I'm **Syed Abdul Wadood** — I enjoy exploring technology, experimenting with ideas, and turning them into useful projects.
 
-- 🧪 Exploring data, machine learning, and AI-powered applications.
-- 🛠️ Building projects and experimenting with new tools.
-- 📊 Interested in turning raw data into useful insights.
-- 🏎️ Formula 1 enthusiast — especially the strategy, telemetry, and race data.
-- 🤝 Always interested in interesting projects and collaborations.
+My interests sit around **Data Science, AI/ML, and software development**. I learn best by building: try an idea, make it work, improve it, and repeat.
 
-## `tech_stack`
+- 🔬 Exploring data, machine learning, and AI-powered applications
+- 🧰 Building projects and experimenting with tools
+- 📊 Turning raw data into useful insights
+- 🏎️ Formula 1 fan — race strategy, telemetry, and performance data
+- 🤝 Open to interesting collaborations
+
+</td>
+<td width="42%" valign="top">
+
+## `> currently_exploring`
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=sparxweb&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub overview stats" />
+
+</td>
+</tr>
+</table>
+
+## `> tech_stack`
 
 <div align="center">
 
-### Languages
+**LANGUAGES**
+
 <img src="https://skillicons.dev/icons?i=python,c,html,css&theme=dark" alt="Python, C, HTML and CSS" />
 
-### Data · Analytics · Tools
+**DATA · ANALYTICS · DEVELOPER TOOLS**
+
 <img src="https://skillicons.dev/icons?i=numpy,pandas,mysql,git,github,vscode&theme=dark" alt="NumPy, Pandas, MySQL, Git, GitHub and VS Code" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=111111" />
+<img src="https://img.shields.io/badge/Excel-Analytics-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine%20Learning-Exploring-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-A78BFA?style=flat-square" />
 
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=111111" />
-  <img src="https://img.shields.io/badge/Excel-Analytics-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-Learning-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Generative%20AI-Exploring-A78BFA?style=flat-square" />
-</p>
-
-## `things_i_build`
+## `> selected_builds`
 
 <div align="center">
 
 <a href="https://github.com/sparxweb/aveniq-projects-manage">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=aveniq-projects-manage&theme=tokyonight&hide_border=true" alt="Aveniq Projects Manage repository card" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=aveniq-projects-manage&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9" alt="Aveniq Projects Manage" />
 </a>
 <a href="https://github.com/sparxweb/aveniq-sentinel">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=aveniq-sentinel&theme=tokyonight&hide_border=true" alt="Aveniq Sentinel repository card" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=aveniq-sentinel&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9" alt="Aveniq Sentinel" />
 </a>
 <a href="https://github.com/sparxweb/vistera-2026">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=vistera-2026&theme=tokyonight&hide_border=true" alt="VISTERA 2026 repository card" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=vistera-2026&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9" alt="VISTERA 2026" />
 </a>
 <a href="https://github.com/sparxweb/TeamCode-AI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=TeamCode-AI&theme=tokyonight&hide_border=true" alt="TeamCode-AI repository card" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=TeamCode-AI&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9" alt="TeamCode AI" />
 </a>
 
 </div>
 
-> These are initial featured repositories based on the projects visible on my profile. I'll refine this selection and add accurate project summaries after reviewing each repository.
-
-## `github_stats`
+## `> github_activity`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sparxweb&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sparxweb&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sparxweb&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=C9D1D9&langs_count=7" alt="Most used languages" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=sparxweb&hide_border=true&background=0D1117&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak" />
 
-<br/>
+<br/><br/>
 
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=sparxweb&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sparxweb&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=sparxweb&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=C4B5FD&area=true&hide_border=true" alt="Contribution activity graph" />
 
 </div>
 
-## `outside_the_terminal`
-
-🏎️ **Formula 1** · Race strategy, telemetry, and data-driven performance.  
-🧠 **Learning** · New tools, AI experiments, and better ways to build.  
-🌌 **Curiosity** · Always asking “what if?” and testing ideas.
-
----
+## `> beyond_the_screen`
 
 <div align="center">
 
-### Thanks for stopping by.
+🏎️ **FORMULA 1** &nbsp; · &nbsp; 🧠 **AI EXPERIMENTS** &nbsp; · &nbsp; 📈 **DATA STORIES** &nbsp; · &nbsp; 🛠️ **SIDE PROJECTS**
 
-*Keep building. Keep experimenting. Keep getting better.*
+*Curiosity drives the build. Consistency ships it.*
 
-<img src="https://komarev.com/ghpvc/?username=sparxweb&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views" />
+</div>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,55:24113d,100:09090f&height=120&section=footer&animation=fadeIn" alt="Purple animated footer wave" />
 
 </div>
