@@ -1,280 +1,198 @@
-<!-- Animated Header Banner -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=45&pause=1000&color=FF0000&center=true&vCenter=true&multiline=true&width=900&height=120&lines=🏎️+SYED+ABDUL+WADOOD;⚡+TECH+ENTREPRENEUR+%7C+DATA+SCIENTIST" alt="Typing SVG" />
-</div>
 
-<br/>
+<img src="assets/hero.gif" width="100%" alt="Syed Abdul Wadood — animated banner">
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
+<img src="assets/lights-out.svg" width="100%" alt="F1 start lights — lights out and away we go">
 
-<br/>
+<a href="https://github.com/sparxweb">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E10600&center=true&vCenter=true&width=700&height=50&lines=Data+Science+%C2%B7+Analytics+%C2%B7+AI%2FML;Software+Development;Future+Founder+%E2%80%94+STARKVEN+Technologies;F1+Strategy+%26+Telemetry+Nerd" alt="Typing roles">
+</a>
 
-<!-- Animated Stats Dashboard -->
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sparxweb&theme=dark" alt="Profile Details" />
-</div>
+<!-- TODO: replace your.email@gmail.com with your real email (3 places in this file) -->
+<a href="https://www.linkedin.com/in/syedabdulwadood12092006/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-2867B2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://www.instagram.com/codewithayaz12/"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-C13584?style=for-the-badge&logo=instagram&logoColor=white"></a>
+<a href="https://wadoodtech.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-44484D?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+<a href="mailto:your.email@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-E10600?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
-<br/>
+<img src="https://komarev.com/ghpvc/?username=sparxweb&label=PIT+LANE+VISITORS&color=E10600&style=for-the-badge" alt="Profile visitors">
 
-<!-- F1 Racing Divider -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF0000&height=80&section=header" />
-</div>
-
-## 🏁 **RACE START** - About Me
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=28&pause=800&color=FF0000&background=000000&center=true&vCenter=true&width=800&lines=Turning+ideas+into+innovation...;Data+into+decisions...;Technology+into+impact!" alt="Philosophy SVG" />
-</div>
-
-<br/>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sparxweb&label=Profile%20Views&color=FF0000&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/sparxweb?label=Followers&style=for-the-badge&color=FF0000" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/sparxweb?label=Stars&style=for-the-badge&color=FFD700" alt="Stars" />
-</p>
-
-### 🚀 **WHO AM I?**
-
-I'm a **Technology Enthusiast** and **Future Entrepreneur** passionate about building innovative digital products at the intersection of **Data Science, AI/ML, and Software Development**.
-
-**My Mission:** Build impactful technology products, solve real-world problems through data and AI, and establish my own technology company - **STARKVEN Technologies**.
-
-<br/>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=24&pause=1000&color=FFD700&background=000000&center=true&vCenter=true&width=800&lines=DATA+SCIENCE+%7C+AI%2FML+%7C+SOFTWARE+DEV;WORKFLOW+AUTOMATION+%7C+CYBERSECURITY;F1+ANALYTICS+%7C+TECH+ENTREPRENEURSHIP" alt="Domains SVG" />
-</div>
-
-<br/>
-
-<!-- Racing Stats Section -->
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sparxweb&theme=dark&hide_border=true&stroke=FF0000&ring=FF0000&fire=FFD700&currStreakLabel=FF0000" alt="Streak Stats" />
-</div>
-
-<br/>
-
----
-
-## 🏆 **POLE POSITION** - Featured Projects
-
-<div align="center">
-  
-### 🛡️ **AVENIQ SENTINEL** 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-> Network intrusion analytics with data-quality controls, leakage safeguards, and ML readiness using CIC-IDS2017 dataset.
-
-[![GitHub](https://img.shields.io/badge/-View%20Repo-181717?style=for-the-badge&logo=github)](https://github.com/sparxweb/aveniq-sentinel)
-
----
-
-### 🍽️ **FOODFLOW - VISTERA 2026**
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-
-> Food waste prevention platform with demand forecasting, safety checks, and surplus recovery workflows.
-
-[![GitHub](https://img.shields.io/badge/-View%20Repo-181717?style=for-the-badge&logo=github)](https://github.com/sparxweb/vistera-2026)
-
----
-
-### 🤖 **TEAMCODE AI**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/-AI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-> AI-assisted code-review platform combining static analysis with AI reasoning and evidence-based fixes.
-
-[![GitHub](https://img.shields.io/badge/-View%20Repo-181717?style=for-the-badge&logo=github)](https://github.com/sparxweb/TeamCode-AI)
-
----
-
-### 📊 **AVENIQ DATAVIZ**
-![PowerBI](https://img.shields.io/badge/-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-
-> Data analytics platform for visualizing spreadsheet data and generating actionable insights.
-
-[![Live Demo](https://img.shields.io/badge/-Live%20Demo-000000?style=for-the-badge&logo=vercel)](https://aveniqdataviz.insforge.site/)
-
----
-
-### ⚡ **AVENIQ FLOW**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Automation](https://img.shields.io/badge/-Workflow-FF6B35?style=for-the-badge)
-
-> Visual workflow automation platform designed to connect processes and automate tasks seamlessly.
-
-[![Live Demo](https://img.shields.io/badge/-Live%20Demo-000000?style=for-the-badge&logo=vercel)](https://aveniq-flow.ai.studio/)
-
----
-
-### 📚 **AVENIQ PROJECTS MANAGE**
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-
-> Platform for discovering academic project ideas and submitting custom development requirements.
-
-[![GitHub](https://img.shields.io/badge/-View%20Repo-181717?style=for-the-badge&logo=github)](https://github.com/sparxweb/aveniq-projects-manage)
-
-</div>
-
-<br/>
-
-<!-- Racing Divider -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF0000&height=80&section=footer" />
 </div>
 
 ---
 
-## ⚙️ **PIT STOP** - Technical Arsenal
+## 01 / DRIVER PROFILE
+
+I'm **Syed Abdul Wadood** — a technology enthusiast passionate about **Data Science, AI/ML, software development and building innovative digital products**. I love transforming ideas into practical solutions, experimenting with new technologies, analysing data and continuously levelling up.
+
+| 🏁 | DRIVER CARD | |
+|---|---|---|
+| 🏎️ | **DRIVER** | Syed Abdul Wadood · **#12** |
+| 🏗️ | **TEAM** | **STARKVEN Technologies** — *formation lap* |
+| 📍 | **BASE** | Hyderabad, India |
+| 🎓 | **SERIES** | BTech Computer Science & Data Science · 3rd year |
+| 🎯 | **MISSION** | Ideas → products · Data → decisions |
+| 🟢 | **STATUS** | Open to DS / ML / AI internships & collaborations |
+| 📫 | **RADIO** | [your.email@gmail.com](mailto:your.email@gmail.com) |
+
+## 02 / RACING DOMAINS
 
 <div align="center">
 
-### 🎯 **CORE LANGUAGES**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![R](https://img.shields.io/badge/-R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
----
-
-### 📊 **DATA SCIENCE & ANALYTICS**
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![PowerBI](https://img.shields.io/badge/-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
----
-
-### 🛠️ **DEVELOPMENT TOOLS**
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/-Google%20Colab-F9AB00?style=for-the-badge&logo=google-colab&logoColor=black)
-
----
-
-### 🤖 **AI & FRAMEWORKS**
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/-Scikit%20Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
----
-
-### ☁️ **PLATFORMS & DEPLOYMENT**
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+<img src="https://img.shields.io/badge/DATA_SCIENCE-E10600?style=for-the-badge">
+<img src="https://img.shields.io/badge/DATA_ANALYTICS_%26_VISUALISATION-D6A84B?style=for-the-badge">
+<img src="https://img.shields.io/badge/AI_%26_MACHINE_LEARNING-44484D?style=for-the-badge">
+<img src="https://img.shields.io/badge/SOFTWARE_DEVELOPMENT-E10600?style=for-the-badge">
+<img src="https://img.shields.io/badge/CYBERSECURITY_%26_NETWORK_ANALYTICS-D6A84B?style=for-the-badge">
+<img src="https://img.shields.io/badge/WORKFLOW_AUTOMATION-44484D?style=for-the-badge">
+<img src="https://img.shields.io/badge/FORMULA_1_ANALYTICS-E10600?style=for-the-badge&logo=f1&logoColor=white">
 
 </div>
 
-<br/>
-
-<!-- Activity Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sparxweb&theme=react-dark&hide_border=true&bg_color=000000&color=FF0000&line=FFD700&point=FFFFFF&area=true" alt="Activity Graph" />
-</div>
-
-<br/>
-
----
-
-## 🏎️ **BEYOND THE CODE** - F1 & Innovation
+## 03 / THE MACHINE — TECH STACK
 
 <div align="center">
 
-### 🏁 **FORMULA 1 PASSION**
-> "I love analyzing race strategies, telemetry data, and performance metrics from F1 - applying the same precision and data-driven approach to my technical work."
+**PROGRAMMING & WEB FUNDAMENTALS**
 
-**Areas of Interest:**
-- 🏁 Race Strategy Analysis
-- 📈 Telemetry & Performance Data
-- 🚦 Pit Stop Optimization
-- 🏆 Championship Analytics
+<img src="https://skillicons.dev/icons?i=python,c,r,html,css&theme=dark" alt="Python, C, R, HTML, CSS">
 
----
+**DATA SCIENCE & ANALYTICS**
 
-### 💡 **ENTREPRENEURIAL VISION**
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white">
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111">
 
-**Future Goal:** Building **STARKVEN Technologies** - a company that develops innovative digital solutions across software, data analytics, AI, and automation.
+**DEVELOPMENT TOOLS**
 
-**Core Values:**
-- ⚡ Learning continuously
-- 🔨 Building real-world projects
-- 🧪 Experimenting with innovative ideas
-- 🎯 Solving problems through technology
-- 💎 Creating products that deliver real value
-
----
-
-### 🎯 **DOMAINS OF INTEREST**
-- 📊 Data Science & Analytics
-- 🤖 Artificial Intelligence & Machine Learning
-- 💻 Software Development
-- 🔒 Cybersecurity & Network Analytics
-- ⚙️ Workflow Automation
-- 📈 Data Visualization
-- 🏢 Technology Entrepreneurship
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code">
 
 </div>
 
-<br/>
-
-<!-- Stats Cards -->
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sparxweb&theme=dark" alt="Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sparxweb&theme=dark&utcOffset=+5.5" alt="Productive Time" />
-</div>
-
-<br/>
-
----
-
-## 🤝 **PIT CREW** - Let's Connect!
+## 04 / RACE TELEMETRY
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syedabdulwadood12092006/)
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/codewithayaz12/)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://wadoodtech.netlify.app)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sparxweb)
+<a href="https://github.com/sparxweb">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sparxweb&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&title_color=E10600&icon_color=D6A84B&text_color=E8E6E1&bg_color=111316" alt="GitHub stats">
+</a>
+<a href="https://github.com/sparxweb">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sparxweb&layout=compact&langs_count=8&hide_border=true&title_color=E10600&text_color=E8E6E1&bg_color=111316" alt="Top languages">
+</a>
+
+<img height="170" src="https://streak-stats.demolab.com?user=sparxweb&hide_border=true&background=111316&stroke=2A2E33&ring=E10600&fire=D6A84B&currStreakNum=E8E6E1&sideNums=E8E6E1&currStreakLabel=D6A84B&sideLabels=E8E6E1&dates=8B8F94" alt="Streak">
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sparxweb&bg_color=111316&color=E8E6E1&line=E10600&point=D6A84B&area_color=E10600&title_color=E10600&area=true&hide_border=true&radius=8&custom_title=SPARXWEB%20RACE%20TELEMETRY%20%E2%80%94%20LAST%2031%20DAYS" alt="Activity graph">
+
+<img src="https://ghchart.rshah.org/E10600/sparxweb" alt="Season heatmap">
+
+<!-- Optional: after setting up the snake workflow, uncomment:
+<img width="100%" src="https://raw.githubusercontent.com/sparxweb/sparxweb/output/snake.svg" alt="Contribution snake">
+-->
 
 </div>
 
-<br/>
+## 05 / FEATURED BUILDS
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=20&pause=1000&color=FFD700&background=000000&center=true&vCenter=true&width=800&lines=💪+BUILDING+THE+FUTURE+WITH+CODE;🚀+TURNING+IDEAS+INTO+INNOVATION;🏆+DATA+SCIENTIST+%7C+AI+ENTHUSIAST+%7C+ENTREPRENEUR" alt="Footer SVG" />
+
+<a href="https://github.com/sparxweb/aveniq-sentinel"><img src="assets/aveniq-sentinel.svg" width="100%" alt="Aveniq Sentinel"></a>
+
+Network intrusion analytics on CIC-IDS2017 — data-quality controls, leakage safeguards and ML readiness.
+
+`Python` `Pandas` `Streamlit` `Plotly`
+
+<br>
+
+<a href="https://github.com/sparxweb/vistera-2026"><img src="assets/foodflow.svg" width="100%" alt="FoodFlow — VISTERA 2026"></a>
+
+Hackathon build for food-waste prevention — demand forecasting, food safety and surplus recovery.
+
+`TypeScript` `Next.js` `Analytics`
+
+<br>
+
+<a href="https://github.com/sparxweb/TeamCode-AI"><img src="assets/teamcode-ai.svg" width="100%" alt="TeamCode AI"></a>
+
+AI-assisted code review — static analysis + AI reasoning + evidence-based suggested fixes.
+
+`Python` `AI` `AST` `LLM`
+
+<br>
+
+<a href="https://github.com/sparxweb/aveniq-projects-manage"><img src="assets/projects-manage.svg" width="100%" alt="Aveniq Projects Manage"></a>
+
+Discover academic project ideas and submit requirements for custom project development.
+
+`TypeScript` `Next.js`
+
+<br>
+
+<a href="https://aveniqdataviz.insforge.site/"><img src="assets/aveniq-dataviz.svg" width="100%" alt="Aveniq DataViz — live"></a>
+
+Analyse spreadsheet data, generate charts and surface useful insights. &nbsp;<img src="https://img.shields.io/badge/STATUS-LIVE-E10600?style=flat-square&labelColor=111316" alt="Live">
+
+`Data Analytics` `Charts` `Insights`
+
+<br>
+
+<a href="https://aveniq-flow.ai.studio/"><img src="assets/aveniq-flow.svg" width="100%" alt="AVENIQ FLOW — live"></a>
+
+Visual workflow automation — connect processes and automate tasks. &nbsp;<img src="https://img.shields.io/badge/STATUS-LIVE-E10600?style=flat-square&labelColor=111316" alt="Live">
+
+`Automation` `Workflows` `Orchestration`
+
+<br>
+
+[**VIEW ALL REPOSITORIES →**](https://github.com/sparxweb?tab=repositories)
+
 </div>
 
-<br/>
+## 06 / PIT WALL — MILESTONES
 
-<!-- Footer Animation -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF0000&height=100&section=footer&text=Syed%20Abdul%20Wadood&fontSize=24&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" />
+
+<img src="https://img.shields.io/github/followers/sparxweb?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=E10600&labelColor=111316" alt="Followers">
+<img src="https://img.shields.io/github/stars/sparxweb?style=for-the-badge&logo=github&logoColor=white&label=TOTAL+STARS&color=D6A84B&labelColor=111316" alt="Stars">
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsparxweb&query=%24.public_repos&style=for-the-badge&logo=github&logoColor=white&label=PUBLIC+REPOS&color=44484D&labelColor=111316" alt="Repos">
+<img src="https://img.shields.io/badge/STARKVEN_TECHNOLOGIES-FORMATION_LAP-D6A84B?style=for-the-badge&labelColor=111316" alt="STARKVEN formation lap">
+
 </div>
 
----
+## 07 / THE LONG GAME — STARKVEN TECHNOLOGIES
+
+I don't just want to use technology — I want to **build it into products**. My ambition is to become a skilled technology professional, solve real-world problems through data and AI, and found **STARKVEN Technologies** — delivering useful digital solutions across software, data analytics, AI and automation.
+
+**What I race by:**
+
+- 🏁 Learning continuously
+- 🏁 Building real-world projects
+- 🏁 Experimenting with innovative ideas
+- 🏁 Solving problems through technology
+- 🏁 Creating products that deliver real value
+
+## 08 / COOLDOWN LAP
 
 <div align="center">
-  
-### 🏎️ **"In F1, every millisecond counts. In tech, every line of code matters."**
+
+**FORMULA 1** &nbsp; / &nbsp; **RACE STRATEGY & TELEMETRY** &nbsp; / &nbsp; **DATA EXPERIMENTS** &nbsp; / &nbsp; **PRODUCT BUILDING**
+
+<br>
+
+<img src="assets/checkered.svg" width="100%" alt="Checkered finish line">
+
+<br>
+
+[**LINKEDIN**](https://www.linkedin.com/in/syedabdulwadood12092006/) &nbsp; • &nbsp;
+[**INSTAGRAM**](https://www.instagram.com/codewithayaz12/) &nbsp; • &nbsp;
+[**PORTFOLIO**](https://wadoodtech.netlify.app) &nbsp; • &nbsp;
+[**EMAIL**](mailto:your.email@gmail.com) &nbsp; • &nbsp;
+[**GITHUB**](https://github.com/sparxweb)
+
+<br>
+
+*"Turning ideas into innovation, data into decisions, and technology into impact."*
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=E10600&height=110&section=footer" width="100%" alt="Racing red wave">
