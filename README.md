@@ -1,16 +1,25 @@
 <div align="center">
 
-<!-- Animated header: hosted SVG animation, no local asset upload required -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,45:24113d,100:6d28d9&height=230&section=header&text=SYED%20ABDUL%20WADOOD&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=CODE%20%2F%20CREATE%20%2F%20INNOVATE&descSize=17&descAlignY=58&animation=fadeIn" alt="Animated purple developer header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090D1A,45:312E81,100:0891B2&text=SYED%20ABDUL%20WADOOD&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=DATA%20%20%E2%80%A2%20%20AI%20%20%E2%80%A2%20%20BUILDING&descSize=16&descColor=BAE6FD&descAlignY=60&animation=fadeIn" alt="Syed Abdul Wadood — Data, AI, Building" />
 
-<a href="https://www.linkedin.com/in/syedabdulwadood12092006/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.instagram.com/codewithayaz12/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://wadoodtech.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Explore-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://github.com/sparxweb"><img src="https://img.shields.io/badge/GitHub-sparxweb-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<br/>
+
+<a href="https://www.linkedin.com/in/syedabdulwadood12092006/">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://www.instagram.com/codewithayaz12/">
+  <img src="https://img.shields.io/badge/INSTAGRAM-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+<a href="https://wadoodtech.netlify.app">
+  <img src="https://img.shields.io/badge/PORTFOLIO-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://github.com/sparxweb">
+  <img src="https://img.shields.io/badge/GITHUB-242938?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=780&lines=Curious+mind.+Builder's+hands.;Exploring+Data+Science+%26+AI%2FML.;Turning+ideas+into+working+projects.;Learning+by+building+and+experimenting." alt="Animated developer introduction" />
+<sub><b>CURIOUS BY NATURE&nbsp; · &nbsp;BUILDER BY CHOICE&nbsp; · &nbsp;ALWAYS ITERATING</b></sub>
 
 </div>
 
@@ -20,94 +29,148 @@
 <tr>
 <td width="58%" valign="top">
 
-## `> whoami`
+## ◈ THE PERSON BEHIND THE CODE
 
-Hey! I'm **Syed Abdul Wadood** — I enjoy exploring technology, experimenting with ideas, and turning them into useful projects.
+I'm **Syed Abdul Wadood**. I enjoy exploring how technology works, testing ideas, and turning them into useful digital products.
 
-My interests sit around **Data Science, AI/ML, and software development**. I learn best by building: try an idea, make it work, improve it, and repeat.
+My interests are centred around **Data Science, AI/ML, and software development**. I believe the best way to learn is to build, experiment, debug, and improve.
 
-- 🔬 Exploring data, machine learning, and AI-powered applications
-- 🧰 Building projects and experimenting with tools
-- 📊 Turning raw data into useful insights
-- 🏎️ Formula 1 fan — race strategy, telemetry, and performance data
-- 🤝 Open to interesting collaborations
+- Exploring data and intelligent applications
+- Building projects and learning through implementation
+- Finding useful patterns in data
+- Following Formula 1 — especially strategy, telemetry, and performance
+- Open to meaningful collaborations
 
 </td>
 <td width="42%" valign="top">
 
-## `> currently_exploring`
+## ◈ CURRENT FOCUS
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=sparxweb&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub overview stats" />
+<img width="100%" src="https://img.shields.io/badge/01%20%20DATA%20SCIENCE-Working%20with%20data-312E81?style=for-the-badge&labelColor=111827" />
+
+<br/><br/>
+
+<img width="100%" src="https://img.shields.io/badge/02%20%20AI%20%2F%20ML-Exploring%20models-0E7490?style=for-the-badge&labelColor=111827" />
+
+<br/><br/>
+
+<img width="100%" src="https://img.shields.io/badge/03%20%20DEVELOPMENT-Building%20projects-6D28D9?style=for-the-badge&labelColor=111827" />
+
+<br/><br/>
+
+<img width="100%" src="https://img.shields.io/badge/04%20%20FORMULA%201-Race%20data%20enthusiast-B45309?style=for-the-badge&labelColor=111827" />
 
 </td>
 </tr>
 </table>
 
-## `> tech_stack`
+## ◈ TOOLKIT
 
 <div align="center">
 
-**LANGUAGES**
+**LANGUAGES & WEB**
 
-<img src="https://skillicons.dev/icons?i=python,c,html,css&theme=dark" alt="Python, C, HTML and CSS" />
-
-**DATA · ANALYTICS · DEVELOPER TOOLS**
-
-<img src="https://skillicons.dev/icons?i=numpy,pandas,mysql,git,github,vscode&theme=dark" alt="NumPy, Pandas, MySQL, Git, GitHub and VS Code" />
+<img src="https://skillicons.dev/icons?i=python,c,html,css&theme=dark" alt="Python, C, HTML, CSS" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=111111" />
-<img src="https://img.shields.io/badge/Excel-Analytics-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine%20Learning-Exploring-8B5CF6?style=flat-square" />
-<img src="https://img.shields.io/badge/Generative%20AI-Exploring-A78BFA?style=flat-square" />
+**DATA & ANALYTICS**
 
-</div>
-
-## `> selected_builds`
-
-<div align="center">
-
-<a href="https://github.com/sparxweb/aveniq-projects-manage">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=aveniq-projects-manage&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9" alt="Aveniq Projects Manage" />
-</a>
-<a href="https://github.com/sparxweb/aveniq-sentinel">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=aveniq-sentinel&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9" alt="Aveniq Sentinel" />
-</a>
-<a href="https://github.com/sparxweb/vistera-2026">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=vistera-2026&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9" alt="VISTERA 2026" />
-</a>
-<a href="https://github.com/sparxweb/TeamCode-AI">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sparxweb&repo=TeamCode-AI&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=C9D1D9" alt="TeamCode AI" />
-</a>
-
-</div>
-
-## `> github_activity`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sparxweb&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=C9D1D9&langs_count=7" alt="Most used languages" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=sparxweb&hide_border=true&background=0D1117&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" />
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" />
 
 <br/><br/>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=sparxweb&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=C4B5FD&area=true&hide_border=true" alt="Contribution activity graph" />
+**DEVELOPER TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql&theme=dark" alt="Git, GitHub, VS Code, MySQL" />
 
 </div>
 
-## `> beyond_the_screen`
+## ◈ SELECTED WORK
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/sparxweb/aveniq-projects-manage">01 / Aveniq Projects Manage</a>
+
+A project in the Aveniq ecosystem.
+
+<sub>REPOSITORY · TYPESCRIPT</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/sparxweb/aveniq-sentinel">02 / Aveniq Sentinel</a>
+
+A Python-based project in the Aveniq ecosystem.
+
+<sub>REPOSITORY · PYTHON</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/sparxweb/vistera-2026">03 / VISTERA 2026</a>
+
+A project repository connected to VISTERA 2026.
+
+<sub>REPOSITORY · TYPESCRIPT</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/sparxweb/TeamCode-AI">04 / TeamCode-AI</a>
+
+A Python project repository.
+
+<sub>REPOSITORY · PYTHON</sub>
+
+</td>
+</tr>
+</table>
+
+## ◈ THE GITHUB CORNER
 
 <div align="center">
 
-🏎️ **FORMULA 1** &nbsp; · &nbsp; 🧠 **AI EXPERIMENTS** &nbsp; · &nbsp; 📈 **DATA STORIES** &nbsp; · &nbsp; 🛠️ **SIDE PROJECTS**
+<a href="https://github.com/sparxweb?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-312E81?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+</a>
+<a href="https://github.com/sparxweb?tab=stars">
+  <img src="https://img.shields.io/badge/WHAT%20I%20STAR-0E7490?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="What I star"/>
+</a>
 
-*Curiosity drives the build. Consistency ships it.*
+<br/><br/>
+
+<sub>Follow the work, not just the numbers. New ideas become better projects one iteration at a time.</sub>
 
 </div>
 
+---
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,55:24113d,100:09090f&height=120&section=footer&animation=fadeIn" alt="Purple animated footer wave" />
+### LET'S CONNECT
+
+<a href="https://www.linkedin.com/in/syedabdulwadood12092006/">LinkedIn</a>
+&nbsp; • &nbsp;
+<a href="https://www.instagram.com/codewithayaz12/">Instagram</a>
+&nbsp; • &nbsp;
+<a href="https://wadoodtech.netlify.app">Portfolio</a>
+&nbsp; • &nbsp;
+<a href="https://github.com/sparxweb">GitHub</a>
+
+<br/><br/>
+
+<sub><i>“Stay curious. Build boldly. Keep improving.”</i></sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0891B2,55:312E81,100:090D1A" alt="Teal and indigo footer wave"/>
 
 </div>
