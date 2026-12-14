@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#202327"/><stop offset="1" stop-color="#111316"/></linearGradient></defs>
+<rect width="900" height="300" rx="18" fill="url(#g)"/>
+<path d="M0 244 H900" stroke="#55595e" stroke-opacity=".5"/>
+<path d="M0 0 H900 V300 H0Z" fill="none" stroke="#777" stroke-opacity=".25"/>
+<path d="M55 54 V230" stroke="#E10600" stroke-width="5"/>
+<text x="82" y="72" fill="#D6A84B" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">03 / FEATURED BUILD</text>
+<text x="82" y="139" fill="#F4F1EA" font-family="Arial,sans-serif" font-weight="700" font-size="48">TEAMCODE AI</text>
+<text x="84" y="184" fill="#D8D8D5" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">AI AGENTS  /  CODE REVIEW</text>
+<text x="84" y="220" fill="#A9ADB1" font-family="Arial,sans-serif" font-size="16">STATIC ANALYSIS  •  EVIDENCE  •  VALIDATION</text>
+<circle cx="800" cy="95" r="44" fill="none" stroke="#E10600" stroke-opacity=".65" stroke-width="2"/>
+<circle cx="800" cy="95" r="27" fill="none" stroke="#D6A84B" stroke-opacity=".8"/>
+<path d="M800 40 V150 M745 95 H855" stroke="#8B8F94" stroke-opacity=".35"/>
+</svg>
