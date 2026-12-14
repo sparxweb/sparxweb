@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="t d">
+<title id="t">Technology and interests map</title><desc id="d">A dark indigo technology map with connected data, AI, analytics and development nodes.</desc>
+<defs>
+ <linearGradient id="o" x1="0" x2="1"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/></linearGradient>
+ <radialGradient id="g"><stop stop-color="#4338CA" stop-opacity=".5"/><stop offset="1" stop-color="#0B1020" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="300" rx="22" fill="#0B1020"/>
+<circle cx="500" cy="145" r="142" fill="url(#g)"/>
+<g fill="none" stroke="url(#o)" stroke-opacity=".38" stroke-width="1.5">
+ <ellipse cx="500" cy="145" rx="390" ry="92"/><ellipse cx="500" cy="145" rx="300" ry="122" transform="rotate(-22 500 145)"/><ellipse cx="500" cy="145" rx="300" ry="122" transform="rotate(22 500 145)"/>
+</g>
+<g stroke="#64748B" stroke-opacity=".5" stroke-width="1.5">
+ <path d="M500 145L165 95M500 145L340 244M500 145L820 92M500 145L780 242M500 145L500 25"/>
+</g>
+<circle cx="500" cy="145" r="63" fill="#111B32" stroke="url(#o)" stroke-width="2"/>
+<text x="500" y="139" fill="#F8FAFC" font-family="Arial" font-size="19" font-weight="700" text-anchor="middle">BUILD</text>
+<text x="500" y="164" fill="#A5B4FC" font-family="Arial" font-size="12" letter-spacing="2" text-anchor="middle">• ITERATE •</text>
+<g font-family="Arial" text-anchor="middle">
+ <g><circle cx="165" cy="95" r="42" fill="#0E7490" fill-opacity=".22" stroke="#22D3EE"/><text x="165" y="101" fill="#CFFAFE" font-size="15" font-weight="700">DATA</text></g>
+ <g><circle cx="340" cy="244" r="39" fill="#5B21B6" fill-opacity=".25" stroke="#A78BFA"/><text x="340" y="250" fill="#EDE9FE" font-size="15" font-weight="700">AI / ML</text></g>
+ <g><circle cx="820" cy="92" r="42" fill="#0E7490" fill-opacity=".22" stroke="#22D3EE"/><text x="820" y="98" fill="#CFFAFE" font-size="14" font-weight="700">ANALYTICS</text></g>
+ <g><circle cx="780" cy="242" r="39" fill="#5B21B6" fill-opacity=".25" stroke="#A78BFA"/><text x="780" y="248" fill="#EDE9FE" font-size="14" font-weight="700">SOFTWARE</text></g>
+ <g><circle cx="500" cy="25" r="24" fill="#172554" stroke="#818CF8"/><text x="500" y="30" fill="#E0E7FF" font-size="11" font-weight="700">F1</text></g>
+</g>
+<g fill="#67E8F9"><circle cx="165" cy="95" r="4"><animate attributeName="r" values="3;6;3" dur="2.5s" repeatCount="indefinite"/></circle><circle cx="820" cy="92" r="4"><animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/></circle></g>
+</svg>
