@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="36" viewBox="0 0 900 36">
+<defs>
+<pattern id="c" width="36" height="36" patternUnits="userSpaceOnUse">
+<rect width="36" height="36" fill="#111316"/>
+<rect width="18" height="18" fill="#E8E6E1"/>
+<rect x="18" y="18" width="18" height="18" fill="#E8E6E1"/>
+<animateTransform attributeName="patternTransform" type="translate" from="0 0" to="-36 0" dur="1.2s" repeatCount="indefinite"/>
+</pattern>
+</defs>
+<rect width="900" height="36" fill="url(#c)"/>
+<rect width="900" height="3" fill="#E10600"/>
+<rect y="33" width="900" height="3" fill="#E10600"/>
+</svg>
