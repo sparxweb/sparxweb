@@ -1,173 +1,92 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero.svg?v=3">
-    <img src="assets/hero.svg?v=3" width="100%" alt="Syed Abdul Wadood — Data, AI and Engineering" />
-  </picture>
 
-  <br/>
+<img src="assets/hero.gif" width="100%" alt="Animated cinematic banner introducing Syed Abdul Wadood" />
 
-  <a href="https://www.linkedin.com/in/syedabdulwadood12092006/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/codewithayaz12/"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://wadoodtech.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/sparxweb"><img src="https://img.shields.io/badge/GITHUB-Follow-202938?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/syedabdulwadood12092006/"><img src="https://img.shields.io/badge/LINKEDIN-LET%E2%80%99S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.instagram.com/codewithayaz12/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://wadoodtech.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
-  <br/><br/>
-  <sub><b>DATA THINKING · PRODUCT BUILDING · CONTINUOUS EXPERIMENTATION</b></sub>
-</div>
-
----
-
-<table>
-<tr>
-<td width="56%" valign="top">
-
-### `01 / WHOAMI`
-
-I'm **Syed Abdul Wadood** — a builder interested in the intersection of **Data Science, AI/ML, and software engineering**.
-
-I enjoy taking an idea from a rough concept to a working product: understanding the problem, shaping the data, designing the workflow, and improving the result through testing.
-
-**What drives me**
-- Turning raw data into useful insight.
-- Building practical AI-powered applications.
-- Learning by shipping, debugging, and iterating.
-- Exploring the data and strategy behind Formula 1.
-
-</td>
-<td width="44%" valign="top">
-
-### `02 / NOW IN THE LAB`
-
-| Focus | Direction |
-|:--|:--|
-| Data | Analysis, visualisation, data quality |
-| AI / ML | Applied machine learning, AI agents |
-| Engineering | Product architecture, full-stack builds |
-| F1 | Race strategy, telemetry, performance data |
-
-**Working principle**
-
-> Build with curiosity. Validate with evidence. Improve with intent.
-
-</td>
-</tr>
-</table>
-
-### `03 / THE TECHNOLOGY MAP`
-
-<div align="center">
-  <img src="assets/stack-orbit.svg?v=3" width="100%" alt="Data, AI, analytics, software and Formula 1 interest map"/>
-</div>
-
-<div align="center">
-
-**LANGUAGES & WEB**
-
-<img src="https://skillicons.dev/icons?i=python,c,html,css&theme=dark" alt="Python, C, HTML and CSS"/>
-
-**DATA & ANALYTICS**
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
-
-**TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql&theme=dark" alt="Git, GitHub, VS Code and MySQL"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=700&color=67E8F9&center=true&vCenter=true&width=700&lines=DATA+SCIENCE+%2F+AI+%2F+SOFTWARE;BUILDING+USEFUL+THINGS+WITH+DATA;CURIOUS+ABOUT+FORMULA+1+TELEMETRY" alt="Animated focus statements" />
 
 </div>
 
 ---
 
-### `04 / SELECTED BUILDS`
+## `01 / THE MINDSET`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I'm **Syed Abdul Wadood**. I work at the intersection of **data science, AI/ML, and software engineering**. I like turning rough ideas into useful products — from understanding the data to building, testing, and improving the experience.
 
-#### [Aveniq Sentinel ↗](https://github.com/sparxweb/aveniq-sentinel)
+<div align="center">
 
-**Network intelligence · Data engineering · ML readiness**
+| `DATA` | `INTELLIGENCE` | `ENGINEERING` | `RACE ANALYTICS` |
+|:---:|:---:|:---:|:---:|
+| Find the signal | Make models useful | Ship real tools | Understand performance |
 
-A network intrusion analytics platform built around CIC-IDS2017, with data-quality controls, leakage safeguards, memory optimisation, and a Streamlit command-centre interface.
+</div>
 
-`Python` `Streamlit` `Pandas` `Plotly`
+## `02 / THE STACK`
 
-</td>
-<td width="50%" valign="top">
+<div align="center">
 
-#### [FOODFLOW ↗](https://github.com/sparxweb/vistera-2026)
+<img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,vscode,mysql&theme=dark" alt="Python, C, HTML, CSS, Git, GitHub, VS Code and MySQL" />
 
-**Forecasting · Food waste prevention · Recovery**
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" /> <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" /> <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" />
 
-A VISTERA 2026 hackathon project connecting demand forecasting, batch preparation, food-safety checks, and surplus recovery workflows.
+</div>
+
+## `03 / SELECTED BUILDS`
+
+<table><tr><td width="50%" valign="top">
+
+<a href="https://github.com/sparxweb/aveniq-sentinel"><img src="assets/projects/sentinel.svg" width="100%" alt="Aveniq Sentinel project banner" /></a>
+
+**[AVENIQ SENTINEL ↗](https://github.com/sparxweb/aveniq-sentinel)**
+
+Network intrusion analytics built around CIC-IDS2017, with data-quality controls, leakage safeguards, memory optimisation, and a Streamlit interface.
+
+`Python` `Pandas` `Streamlit` `Plotly`
+
+</td><td width="50%" valign="top">
+
+<a href="https://github.com/sparxweb/vistera-2026"><img src="assets/projects/foodflow.svg" width="100%" alt="FoodFlow project banner" /></a>
+
+**[FOODFLOW ↗](https://github.com/sparxweb/vistera-2026)**
+
+A hackathon concept connecting demand forecasting, food preparation, safety checks, and surplus recovery workflows.
 
 `TypeScript` `Next.js` `Analytics`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</td></tr><tr><td width="50%" valign="top">
 
-#### [TeamCode AI ↗](https://github.com/sparxweb/TeamCode-AI)
+<a href="https://github.com/sparxweb/TeamCode-AI"><img src="assets/projects/teamcode.svg" width="100%" alt="TeamCode AI project banner" /></a>
 
-**AI agents · Code review · Automated remediation**
+**[TEAMCODE AI ↗](https://github.com/sparxweb/TeamCode-AI)**
 
-A hybrid code-review platform combining deterministic static analysis with AI reasoning, evidence-backed findings, and validation of suggested fixes.
+A hybrid code-review platform combining static analysis with AI reasoning, evidence-backed findings, and suggested-fix validation.
 
 `Python` `AI` `AST` `LLM`
 
-</td>
-<td width="50%" valign="top">
+</td><td width="50%" valign="top">
 
-#### [Aveniq Projects Manage ↗](https://github.com/sparxweb/aveniq-projects-manage)
+<a href="https://github.com/sparxweb/aveniq-projects-manage"><img src="assets/projects/projects.svg" width="100%" alt="Projects Manage project banner" /></a>
 
-**Product development · Project discovery**
+**[PROJECTS MANAGE ↗](https://github.com/sparxweb/aveniq-projects-manage)**
 
 A platform for discovering academic project ideas and submitting requirements for custom project development.
 
 `TypeScript` `Next.js`
 
-</td>
-</tr>
-</table>
+</td></tr></table>
 
----
-
-### `05 / CONTRIBUTION TRAIL`
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sparxweb/sparxweb/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sparxweb/sparxweb/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/sparxweb/sparxweb/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%"/>
-  </picture>
-  <sub>If the animation is not visible yet, run the included GitHub Actions workflow once.</sub>
-</div>
-
----
+## `04 / BEYOND THE SCREEN`
 
 <div align="center">
 
-### `06 / BEYOND THE SCREEN`
+**FORMULA 1** &nbsp; / &nbsp; **DATA STORIES** &nbsp; / &nbsp; **AI EXPERIMENTS** &nbsp; / &nbsp; **SIDE PROJECTS**
 
-**FORMULA 1** &nbsp; · &nbsp; **DATA STORIES** &nbsp; · &nbsp; **AI EXPERIMENTS** &nbsp; · &nbsp; **SIDE PROJECTS**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:6366F1,100:9333EA&height=3&section=footer" width="100%" />
 
-<br/>
-
-<a href="https://www.linkedin.com/in/syedabdulwadood12092006/">LINKEDIN</a>
-&nbsp; / &nbsp;
-<a href="https://www.instagram.com/codewithayaz12/">INSTAGRAM</a>
-&nbsp; / &nbsp;
-<a href="https://wadoodtech.netlify.app">PORTFOLIO</a>
-&nbsp; / &nbsp;
-<a href="https://github.com/sparxweb">GITHUB</a>
-
-<br/><br/>
+<a href="https://www.linkedin.com/in/syedabdulwadood12092006/">LinkedIn</a> &nbsp; • &nbsp; <a href="https://www.instagram.com/codewithayaz12/">Instagram</a> &nbsp; • &nbsp; <a href="https://wadoodtech.netlify.app">Portfolio</a> &nbsp; • &nbsp; <a href="https://github.com/sparxweb">GitHub</a>
 
 <sub><i>Curiosity starts it. Consistency moves it forward.</i></sub>
 
