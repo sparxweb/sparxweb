@@ -42,8 +42,6 @@ I'm **Syed Abdul Wadood** — a technology enthusiast passionate about **Data Sc
 <img src="https://img.shields.io/badge/DATA_ANALYTICS_%26_VISUALISATION-D6A84B?style=for-the-badge">
 <img src="https://img.shields.io/badge/AI_%26_MACHINE_LEARNING-44484D?style=for-the-badge">
 <img src="https://img.shields.io/badge/SOFTWARE_DEVELOPMENT-E10600?style=for-the-badge">
-<img src="https://img.shields.io/badge/CYBERSECURITY_%26_NETWORK_ANALYTICS-D6A84B?style=for-the-badge">
-<img src="https://img.shields.io/badge/WORKFLOW_AUTOMATION-44484D?style=for-the-badge">
 <img src="https://img.shields.io/badge/FORMULA_1_ANALYTICS-E10600?style=for-the-badge&logo=f1&logoColor=white">
 
 </div>
